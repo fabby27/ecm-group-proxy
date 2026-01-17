@@ -1,0 +1,17 @@
+{
+  "name": "ecm-group-proxy",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Reverse proxy server for ecm-group.org",
+  "main": "standalone-proxy.js",
+  "scripts": {
+    "start": "node standalone-proxy.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "axios": "^1.12.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
